@@ -1,5 +1,5 @@
 import com.javanauta.usuario.entity.Usuario;
-import com.kadolas.aprendendospring.infraestructure.repository.UsuarioRepository;
+import com.javanauta.usuario.repository.UsuarioRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
